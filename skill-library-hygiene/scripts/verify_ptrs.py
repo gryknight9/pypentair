@@ -18,7 +18,8 @@ import re
 import sys
 
 
-def main():
+def main() -> int:
+    """Run the pointer verification and exit with the appropriate code."""
     if len(sys.argv) < 2:
         print(__doc__)
         return 2
